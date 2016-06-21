@@ -105,6 +105,10 @@ This property is used to control the curvature of the thumbs. The property can h
 
 Setting this property as true will show shadow around the thumbs.
 
+# License
+
+MultiStepSlider is available under the MIT License.
+
 # Reference
 
 https://github.com/warchimede/RangeSlider/
